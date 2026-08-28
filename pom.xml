@@ -8,6 +8,24 @@
   <artifactId>nextcloud-sdk-parent</artifactId>
   <version>1.0</version>
   <packaging>pom</packaging>
+  <name>Nextcloud SDK Parent</name>
+  <description>Parent and dependency-management build for the modular Nextcloud Java SDK.</description>
+  <url>https://github.com/uriakleahcim/nextcloud-sdk</url>
+
+  <developers>
+    <developer>
+      <id>uriakleahcim</id>
+      <name>uriakleahcim</name>
+      <url>https://github.com/uriakleahcim</url>
+    </developer>
+  </developers>
+
+  <scm>
+    <connection>scm:git:https://github.com/uriakleahcim/nextcloud-sdk.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/uriakleahcim/nextcloud-sdk.git</developerConnection>
+    <url>https://github.com/uriakleahcim/nextcloud-sdk</url>
+    <tag>HEAD</tag>
+  </scm>
 
   <modules>
     <module>modules/nextcloud-sdk-admin</module>
