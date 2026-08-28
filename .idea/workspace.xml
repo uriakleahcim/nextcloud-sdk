@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AIDiffSettings">
+    <option name="showAIDiff" value="false" />
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="057d1ea6-2711-4cef-8903-8e84a615f456" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/distribution/nextcloud-sdk-bom/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/distribution/nextcloud-sdk/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/distribution/nextcloud-sdk/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/MANUAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AbstractNextcloudAdminClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminAppOperation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminAuthClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminGroup.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminIdentity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminOccCommandPlan.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminOcsParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminProvisioningOperation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminRiskLevel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminUser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminUserCreateRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/AdminUserCreated.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminAppsClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminClientException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminCredentials.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminGroupsClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminOccBridge.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminSharesSupport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminUsersClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/test/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminAppsClientTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/test/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminClientTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/test/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminGroupsClientTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/test/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminOccBridgeTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/test/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminSharesSupportTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/test/java/io/github/uriakleahcim/nextcloud/admin/NextcloudAdminUsersClientTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-admin/src/test/java/io/github/uriakleahcim/nextcloud/admin/NextcloudSdkFunctionalityTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/MANUAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/AbstractNextcloudClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/CommentInfo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/FileVersion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/LoginFlowInitiation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/LoginFlowResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudCapabilities.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudClientException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudCommentsClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudCredentials.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudFilesClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudLoginFlowClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudShareesClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudSharesClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudTrashClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudUser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudUserStatusClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudUsersClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/NextcloudVersionsClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/OcsParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/PredefinedStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/ShareCreateRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/ShareInfo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/SharePermission.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/ShareType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/ShareUpdateRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/Sharee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/TrashItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/UserStatusInfo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/WebDavOperation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/WebDavParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/io/github/uriakleahcim/nextcloud/client/WebDavResource.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/test/java/io/github/uriakleahcim/nextcloud/client/LoginFlowClientTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-client/src/test/java/io/github/uriakleahcim/nextcloud/client/NextcloudClientTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/MANUAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/ConfigLoader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/ConfigPaths.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/EnvFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/EnvironmentSecretResolver.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/LocalUserAccountRecord.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/LocalUserAccountRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/LocalUserAccountStore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/NextcloudAccountConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/NextcloudAdminConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/NextcloudMcpConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/SecretResolver.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/ServerConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/ToolCatalogConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/ToolPolicyConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/YamlConfigLoader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/validation/ConfigValidationError.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/io/github/uriakleahcim/nextcloud/config/validation/ConfigValidator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/test/java/io/github/uriakleahcim/nextcloud/config/ConfigValidatorTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-config/src/test/java/io/github/uriakleahcim/nextcloud/config/LocalUserAccountStoreTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/MANUAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/error/ConfigurationException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/error/NextcloudApiException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/error/NextcloudMcpException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/error/ToolExecutionException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/id/AccountId.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/id/InvocationId.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/id/PrincipalId.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/id/ToolId.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/result/ErrorResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/result/OperationResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/result/PageResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/result/ProgressEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/util/Preconditions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/io/github/uriakleahcim/nextcloud/core/util/StringMasks.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-core/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/MANUAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/BasicAuth.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/BearerAuth.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/HttpClientAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/HttpHeadersBuilder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/HttpMethod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/HttpRequestSpec.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/HttpResponseSpec.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/JdkHttpClientAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/NextcloudHttpRequestFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/RateLimitPolicy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/io/github/uriakleahcim/nextcloud/http/RetryPolicy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-http/src/test/java/io/github/uriakleahcim/nextcloud/http/HttpHelpersTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/MANUAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/AccountAccessPolicy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/AuditEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/AuditSink.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/CompositeAuditSink.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/ConfirmationTokenEvaluator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/InMemoryAuditSink.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/LoggingAuditSink.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/Principal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/PrincipalContext.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/Scope.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/ScopeEvaluator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/Scopes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/SecretMasker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/ToolAccessPolicy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/io/github/uriakleahcim/nextcloud/security/ToolPermission.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-security/src/test/java/io/github/uriakleahcim/nextcloud/security/SecurityPolicyTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/MANUAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolContent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolDescriptor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolInputSchema.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolInvocation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolInvocationContext.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolOutputSchema.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolParameter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolSecurity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/io/github/uriakleahcim/nextcloud/tool/api/ToolValueType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-api/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/MANUAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/main/java/io/github/uriakleahcim/nextcloud/tool/catalog/ExportFormat.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/main/java/io/github/uriakleahcim/nextcloud/tool/catalog/NormalizedParameter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/main/java/io/github/uriakleahcim/nextcloud/tool/catalog/ToolCatalog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/main/java/io/github/uriakleahcim/nextcloud/tool/catalog/ToolCatalogBuilder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/main/java/io/github/uriakleahcim/nextcloud/tool/catalog/ToolCatalogEntry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/main/java/io/github/uriakleahcim/nextcloud/tool/catalog/ToolCatalogExporter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/main/java/io/github/uriakleahcim/nextcloud/tool/catalog/ToolCatalogJsonWriter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/main/java/io/github/uriakleahcim/nextcloud/tool/catalog/ToolDescriptorNormalizer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/test/java/io/github/uriakleahcim/nextcloud/tool/catalog/ToolCatalogBuilderTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/test/java/io/github/uriakleahcim/nextcloud/tool/catalog/ToolCatalogExporterTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-catalog/src/test/java/io/github/uriakleahcim/nextcloud/tool/catalog/ToolDescriptorNormalizerTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/MANUAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/DefaultToolPolicyInterceptor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/InMemoryToolRegistry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolArgumentMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolArgumentValidator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolAuditSink.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolDispatcher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolPolicyDecision.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolPolicyInterceptor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolRegistration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolRegistry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolRuntimeContext.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolValidationResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules/nextcloud-sdk-tool-runtime/src/test/java/io/github/uriakleahcim/nextcloud/tool/runtime/ToolDispatcherTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/remote-xps/Invoke-XpsSnapshot.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/remote-xps/docker-compose.remote-dev.override.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/remote-xps/xps-git-post-receive.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/remote-xps/xps-snapshot-remote.sh" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="204" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="3.533078955848899E-166" />
+      <entry key="MS500" value="1.633051361390317E-33" />
+      <entry key="S2" value="1.4299206807918452E-8" />
+      <entry key="S5" value="0.001436069579880007" />
+      <entry key="S10" value="0.07446947540021051" />
+      <entry key="S30" value="1.2773491608946657" />
+      <entry key="S60" value="2.7536641766342487" />
+      <entry key="M2" value="4.297091548329981" />
+      <entry key="M5" value="6.8274806986053855" />
+      <entry key="M10" value="9.399441245559512" />
+      <entry key="M15" value="10.980581220801916" />
+      <entry key="M30" value="13.32824544325208" />
+      <entry key="H1" value="14.948284476981641" />
+      <entry key="H2" value="15.91196078441521" />
+      <entry key="H4" value="16.43925258965528" />
+      <entry key="D1" value="16.904110202282265" />
+      <entry key="W1" value="16.986240425507148" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0000000005576195" />
+      <entry key="MS500" value="1.0141015738666004" />
+      <entry key="S2" value="1.344601297541472" />
+      <entry key="S5" value="1.6536332559350821" />
+      <entry key="S10" value="1.832852407592017" />
+      <entry key="S30" value="2.222884986900711" />
+      <entry key="S60" value="2.504970063853216" />
+      <entry key="M2" value="2.718557573673429" />
+      <entry key="M5" value="3.002640593038802" />
+      <entry key="M10" value="3.77445917689326" />
+      <entry key="M15" value="4.622105009606619" />
+      <entry key="M30" value="6.360841214114104" />
+      <entry key="H1" value="7.845007063945406" />
+      <entry key="H2" value="8.821899548961262" />
+      <entry key="H4" value="9.38333361438755" />
+      <entry key="D1" value="9.893157442128464" />
+      <entry key="W1" value="9.98463409603975" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.016630784101367094" />
+      <entry key="MS500" value="0.4442508411669093" />
+      <entry key="S2" value="1.058206609020998" />
+      <entry key="S5" value="1.491508792562661" />
+      <entry key="S10" value="1.8101721097360748" />
+      <entry key="S30" value="3.453984751286402" />
+      <entry key="S60" value="5.22997470801" />
+      <entry key="M2" value="6.998920230476728" />
+      <entry key="M5" value="9.821709983144826" />
+      <entry key="M10" value="13.167854035801556" />
+      <entry key="M15" value="15.5974127638162" />
+      <entry key="M30" value="19.68520455606101" />
+      <entry key="H1" value="22.79082363402206" />
+      <entry key="H2" value="24.732453434935948" />
+      <entry key="H4" value="25.821833102591437" />
+      <entry key="D1" value="26.79713461611329" />
+      <entry key="W1" value="26.97085532500633" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3IX2E2vhkzQpwtawyZSyheFnyH7" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showScratchesAndConsoles" value="false" />
+    <option name="showVisibilityIcons" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven.nextcloud-sdk [clean].executor": "Run",
+    "Maven.nextcloud-sdk [compile].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/jbeas/Repositories/Dev.java-2026/artifacts/nextcloud-sdk",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/jbeas/Repositories/Dev.java-2026/artifacts/nextcloud-sdk/src/main/java/io/github/uriakleahcim/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.30032292",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\jbeas\Repositories\Dev.java-2026\artifacts\nextcloud-sdk" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn clean" />
+      <command value="mvn compile" />
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="057d1ea6-2711-4cef-8903-8e84a615f456" name="Changes" comment="" />
+      <created>1787896480618</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1787896480618</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/io/github/uriakleahcim/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

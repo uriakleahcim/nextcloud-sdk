@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="http://maven.apache.org/POM/4.0.0"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>io.github.uriakleahcim.nextcloud</groupId>
+  <artifactId>nextcloud-sdk-bom</artifactId>
+  <version>1.0</version>
+  <packaging>pom</packaging>
+  <name>Nextcloud SDK BOM</name>
+  <description>Dependency version alignment for Nextcloud SDK modules.</description>
+
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>io.github.uriakleahcim.nextcloud</groupId>
+        <artifactId>nextcloud-sdk-core</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.github.uriakleahcim.nextcloud</groupId>
+        <artifactId>nextcloud-sdk-config</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.github.uriakleahcim.nextcloud</groupId>
+        <artifactId>nextcloud-sdk-http</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.github.uriakleahcim.nextcloud</groupId>
+        <artifactId>nextcloud-sdk-client</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.github.uriakleahcim.nextcloud</groupId>
+        <artifactId>nextcloud-sdk-admin</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.github.uriakleahcim.nextcloud</groupId>
+        <artifactId>nextcloud-sdk-security</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.github.uriakleahcim.nextcloud</groupId>
+        <artifactId>nextcloud-sdk-tool-api</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.github.uriakleahcim.nextcloud</groupId>
+        <artifactId>nextcloud-sdk-tool-catalog</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.github.uriakleahcim.nextcloud</groupId>
+        <artifactId>nextcloud-sdk-tool-runtime</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+</project>
